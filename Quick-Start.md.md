@@ -1,3 +1,9 @@
+This example demonstrates how to:
+
+- Load an OpenAI model using your API key
+- Register a tool (`QuickInternetTool`) for internet-based queries
+- Use `ReactAgent` to process the query using a structured reasoning loop
+
 ```python
 import os
 from agentpro import ReactAgent
@@ -26,14 +32,8 @@ response = agent.run(query)
 print(response.final_answer)
 ```
 
-This example demonstrates how to:
 
-- Load an OpenAI model using your API key
-- Register a tool (`QuickInternetTool`) for internet-based queries
-- Use `ReactAgent` to process the query using a structured reasoning loop
-
-
-You can set your `OPENAI_API_KEY` using one of the following methods:
+You can also set your `OPENAI_API_KEY` using one of the following methods:
 
 ### For Linux/macOS:
 ```bash
