@@ -177,6 +177,6 @@ os.environ["TRAVERSAAL_PRO_API_KEY"] = "your_traversaal_api_key"
 traversaal_rag_tool = TraversaalProRAGTool(api_key=userdata.get("TRAVERSAAL_PRO_API_KEY"), document_names="<document name 1, document name 2>")
 
 # Optional: Test it
-output = traversaal_rag_tool.run("What is the chemical safety protocol?")
+output = traversaal_rag_tool.run("What is the policy for remote work in <document name>")
 print(output)
 ```
