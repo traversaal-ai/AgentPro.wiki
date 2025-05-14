@@ -1,5 +1,3 @@
-## Supported Providers
-
 - **OpenAI** — via the official `openai` Python SDK  
 - **LiteLLM** — supports OpenAI, Anthropic, OpenRouter, and more using a unified API
 
