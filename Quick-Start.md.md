@@ -38,9 +38,7 @@ This example demonstrates how to:
 - Use `ReactAgent` to process the query using a structured reasoning loop
 
 
-## Before You Run
-
-Set your `OPENAI_API_KEY` is set using one of the following methods:
+You can set your `OPENAI_API_KEY` using one of the following methods:
 
 ### For Linux/macOS:
 ```bash
