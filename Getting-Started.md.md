@@ -23,7 +23,7 @@ pip install -r requirements.txt
 
 ## Environment Variables
 
-Make sure you set required API Key too. For example for your `OPENAI_API_KEY` is set using one of the following methods:
+Make sure you set required API Key too if model or tool required. For example for your `OPENAI_API_KEY` is set using one of the following methods:
 
 ### .env file
 ```env
