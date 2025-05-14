@@ -39,3 +39,17 @@ tool = CalculateTool()
 result = tool.run("2 + 3 * (5 - 1)")
 print(result)
 ```
+
+## AresInternetTool
+
+This tool uses the [Ares API by Traversaal](https://api.traversaal.ai/) to fetch **live and detailed** information from the internet, including clean summaries and related links.
+
+```python
+from agentpro.tools import AresInternetTool
+
+tool = AresInternetTool()
+result = tool.run("Best restaurants in San Francisco")
+print(result)
+```
+### API Key Required
+You must set your Ares API key via .env file:
