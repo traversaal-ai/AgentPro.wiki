@@ -32,7 +32,7 @@ This example demonstrates how to:
 
 ---
 
-## ✅ Before You Run
+## Before You Run
 
 Make sure your `OPENAI_API_KEY` is set using one of the following methods:
 
