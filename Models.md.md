@@ -9,11 +9,26 @@ AgentPro supports multiple language model backends through a unified client inte
 - **LiteLLM** — supports OpenAI, Anthropic, OpenRouter, and more using a unified API
 
 
-## Base Class: `ModelClient`
-
-All models in AgentPro inherit from the `ModelClient` interface, which defines the standard method used by the agent to generate responses.
+## OpenAI Integration
+The `OpenAIClient` uses OpenAI’s SDK to make chat completions with GPT models such as `gpt-4o`.
 
 ```python
-class ModelClient:
-    def chat_completion(system_prompt: str, user_prompt: str, temperature: float = 0.7) -> str
+from agentpro.model import OpenAIClient
+
+client = OpenAIClient(api_key="your-key", model_name="gpt-4o")
+response = client.chat_completion("You are an assistant.", "Tell me a joke.")
+```
+
+## LiteLLM Integration
+The `LiteLLMClient` enables flexible routing across LLM providers using the [litellm](https://github.com/BerriAI/litellm) interface.
+
+```python
+from agentpro.model import LiteLLMClient
+
+client = LiteLLMClient(
+    api_key="your-key",
+    model_name="claude-3-haiku",
+    litellm_provider="anthropic"
+)
+response = client.chat_completion("You are helpful.", "Summarize this article.")
 ```
