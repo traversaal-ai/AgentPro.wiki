@@ -22,3 +22,31 @@ pip install -r requirements.txt
 ```
 
 ## Environment Variables
+
+Make sure you set required API Key too. For example for your `OPENAI_API_KEY` is set using one of the following methods:
+
+### .env file
+```env
+OPENAI_API_KEY=your_openai_api_key
+```
+
+### Directly in python script
+```python
+import os
+os.environ["OPENAI_API_KEY"] = "your_openai_api_key"
+```
+
+### For Linux/macOS:
+```bash
+export OPENAI_API_KEY=your_openai_api_key
+```
+
+### For Windows:
+For Command Prompt
+```bash
+set OPENAI_API_KEY=your_openai_api_key
+```
+For PowerShell
+```bash
+$env:OPENAI_API_KEY="your_openai_api_key"
+```
