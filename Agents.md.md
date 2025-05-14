@@ -23,6 +23,8 @@ import os
 from agentpro import ReactAgent, create_model
 from agentpro.tools import QuickInternetTool, CalculateTool
 
+os.environ["OPENAI_API_KEY"] = "<openai_api_key>"
+
 # Load a model (can also use LiteLLM or Claude)
 model = create_model(
     provider="openai",
