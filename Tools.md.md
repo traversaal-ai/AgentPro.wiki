@@ -51,8 +51,10 @@ tool = AresInternetTool()
 result = tool.run("Best restaurants in San Francisco")
 print(result)
 ```
-### API Key Required
-You must set your Ares API key via .env file:
+Make sure, you set your `Ares API` key via .env file:
+```
+Ares API=Ares API
+```
 
 
 ## SlideGenerationTool
@@ -79,4 +81,16 @@ input_data = {
 }
 result = tool.run(input_data)
 print(result)
+```
+
+## UserInputTool
+
+This tool allows the agent to **pause and ask the user for more information** before proceeding. It's useful when the agent needs clarification or additional context to complete a task.
+
+```python
+from agentpro.tools import UserInputTool
+
+tool = UserInputTool()
+result = tool.run("Please provide more details about your project goals.")
+print("Agent received:", result)
 ```
