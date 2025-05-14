@@ -20,11 +20,13 @@ This tool allows the agent to search the web using [DuckDuckGo](https://duckduck
 ```python
 from agentpro.tools import QuickInternetTool
 
-tool = QuickInternetTool()
-result = tool.run("Latest advancements in AI")
-print(result)
-```
+quick_tool = QuickInternetTool()
 
+print(quick_tool.get_tool_description())  # Optional
+
+# Perform search
+output = quick_tool.run("Height of Eiffel Tower")
+```
 
 ## CalculateTool
 
@@ -33,9 +35,11 @@ This tool allows the agent to perform basic arithmetic calculations using Python
 ```python
 from agentpro.tools import CalculateTool
 
-tool = CalculateTool()
-result = tool.run("2 + 3 * (5 - 1)")
-print(result)
+calc = CalculateTool()
+print(calc.get_tool_description())  # Optional
+
+# Run a sample calculation
+print(calc.run("2 + 3 * (5 - 1)"))  # Should return "14"
 ```
 
 ## AresInternetTool
