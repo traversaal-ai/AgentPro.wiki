@@ -23,3 +23,19 @@ response = agent.run(query)
 
 print(response.final_answer)
 ```
+
+This example demonstrates how to:
+
+- Load an OpenAI model using your API key
+- Register a tool (`QuickInternetTool`) for internet-based queries
+- Use `ReactAgent` to process the query using a structured reasoning loop
+
+---
+
+## ✅ Before You Run
+
+Make sure your `OPENAI_API_KEY` is set either in your `.env` file:
+
+```env
+OPENAI_API_KEY=your_openai_api_key
+```
