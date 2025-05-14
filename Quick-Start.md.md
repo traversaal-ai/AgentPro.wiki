@@ -32,26 +32,3 @@ response = agent.run(query)
 print(response.final_answer)
 ```
 You can also use this [Quick Start](https://github.com/traversaal-ai/AgentPro/blob/main/cookbook/quick_start.ipynb) jupyter notebook to run AgentPro quickly in Colab.
-
-Methods to set your `OPENAI_API_KEY`:
-
-### For Linux/macOS:
-```bash
-export OPENAI_API_KEY=your_openai_api_key
-```
-
-### For Windows:
-For Command Prompt
-```bash
-set OPENAI_API_KEY=your_openai_api_key
-```
-For PowerShell
-```bash
-$env:OPENAI_API_KEY="your_openai_api_key"
-```
-
-### directly in python script
-```python
-import os
-os.environ["OPENAI_API_KEY"] = "your_openai_api_key"
-```
