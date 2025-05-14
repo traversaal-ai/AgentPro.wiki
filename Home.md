@@ -22,7 +22,7 @@ It supports:
 - [Models](./Models.md)  
   End-to-end code example to get your first agent running
 
-- [Tools](./Tools-API.md)  
+- [Tools](./Tools.md)  
   Overview of built-in tools and how to use them
 
 - [Create Custom Tools](./Create-Custom-Tools.md)  
