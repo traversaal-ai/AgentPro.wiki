@@ -27,7 +27,7 @@ It supports:
 - [Create Custom Tools](./Create-Custom-Tools.md)  
   Guide to building and registering your own tools
 
-- [Agents](./Agents.md)
+- [Agents](./Agents.md)   
   Implement ReAct-style agents that reason step-by-step and interact with tools
 
 ## 💡 Use Cases
