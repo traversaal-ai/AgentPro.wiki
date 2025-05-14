@@ -1,12 +1,18 @@
 This guide provides step-by-step instructions to install AgentPro, set up your environment, and run your first agent using an OpenAI model and built-in tools.
 
 
-## Installation
+## Quick Installation
 
 Install AgentPro directly from the GitHub repository using pip:
 
 ```bash
 pip install git+https://github.com/traversaal-ai/AgentPro.git -q
+```
+
+## For Fixed version
+To ensure your environment uses a fixed version of this package.
+```bash
+pip install git+https://github.com/traversaal-ai/AgentPro.git@<commit> -q
 ```
 
 ## Developer Mode
