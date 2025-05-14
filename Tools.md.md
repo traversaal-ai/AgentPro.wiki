@@ -106,3 +106,15 @@ tool = YFinanceTool()
 result = tool.run({"ticker": "AAPL", "detail_level": "extended"})
 print(result)
 ```
+
+## TraversaalProRAGTool
+
+This tool connects to the **Traversaal Pro RAG API** to perform intelligent document retrieval. It returns context-aware answers and relevant excerpts from internal or uploaded documents.
+
+```python
+from agentpro.tools import TraversaalProRAGTool
+
+tool = TraversaalProRAGTool()
+response = tool.run("chemical safety protocol")
+print(response)
+```
