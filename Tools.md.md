@@ -12,6 +12,36 @@ Each tool includes:
 - An **action_type** (used internally in action plans)
 - An **input_format** (to define what input the tool expects)
 
+## Tool Example
+```python
+import os
+from agentpro import ReactAgent
+from agentpro.tools import QuickInternetTool, CalculateTool
+from agentpro import create_model
+
+os.environ["OPENAI_API_KEY"] = "<openai_api_key>"
+
+# Create a model with OpenAI
+model = create_model(
+    provider="openai",
+    model_name="gpt-4o",
+    api_key=os.getenv("OPENAI_API_KEY", None)
+)
+
+# Initialize tools HERE ...
+quick_internet_tool = QuickInternetTool()
+calculator_tool = CalculateTool()
+tools = [quick_internet_tool, calculator_tool]
+
+# Initialize agent
+agent = ReactAgent(model=model, tools=tools)
+
+# Run a query
+query = "What is the height of the Eiffel Tower in inches?"
+response = agent.run(query)
+
+print(response.final_answer)
+```
 
 ## QuickInternetTool
 
