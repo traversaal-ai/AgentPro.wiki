@@ -8,7 +8,6 @@ AgentPro supports multiple language model backends through a unified client inte
 - **OpenAI** — via the official `openai` Python SDK  
 - **LiteLLM** — supports OpenAI, Anthropic, OpenRouter, and more using a unified API
 
----
 
 ## Base Class: `ModelClient`
 
