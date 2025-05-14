@@ -39,3 +39,18 @@ Make sure your `OPENAI_API_KEY` is set either in your `.env` file:
 ```env
 OPENAI_API_KEY=your_openai_api_key
 ```
+
+Or set it manually in your terminal environment:
+
+For Linux/macOS:
+```bash
+export OPENAI_API_KEY=your_openai_api_key
+```
+For Windows (Command Prompt):
+```bash
+set OPENAI_API_KEY=your_openai_api_key
+```
+For Windows (PowerShell):
+```bash
+$env:OPENAI_API_KEY="your_openai_api_key"
+```
