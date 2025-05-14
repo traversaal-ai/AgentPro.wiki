@@ -1,15 +1,10 @@
-Before you start, set your `OPENAI_API_KEY`:
-
-For Linux/macOS Terminal:
-```bash
-export OPENAI_API_KEY=your_openai_api_key
-```
-
 ```python
 import os
 from agentpro import ReactAgent
 from agentpro.tools import QuickInternetTool
 from agentpro import create_model
+
+os.environ["OPENAI_API_KEY"] = "<openai_api_key>"
 
 # Create a model with OpenAI
 model = create_model(
