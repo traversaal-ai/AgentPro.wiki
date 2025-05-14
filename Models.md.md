@@ -3,13 +3,26 @@
 
 
 ## OpenAI Integration
-The `OpenAIClient` uses OpenAI’s SDK to make chat completions with GPT models such as `gpt-4o`.
+The `create_model` uses OpenAI’s SDK to make chat completions with GPT models such as `gpt-4o`.
 
 ```python
-from agentpro.model import OpenAIClient
+import os
+from agentpro import create_model
 
-client = OpenAIClient(api_key="your-key", model_name="gpt-4o")
-response = client.chat_completion("You are an assistant.", "Tell me a joke.")
+# Create a model with OpenAI
+model = create_model(
+    provider="openai",
+    model_name="gpt-4o",
+    api_key=os.getenv("OPENAI_API_KEY", None)
+)
+
+# Optional: Test it
+response = model.chat_completion(
+    system_prompt="You are a helpful assistant.",
+    user_prompt="Tell me a joke."
+)
+
+print(response)
 ```
 
 ## LiteLLM Integration
