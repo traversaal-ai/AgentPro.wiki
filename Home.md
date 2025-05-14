@@ -19,7 +19,7 @@ It supports:
   End-to-end code example to get your first agent running
 
 - [Models](./Models.md)  
-  Overview of supported models and their use
+  Configure and use language models via OpenAI or LiteLLM
 
 - [Tools](./Tools.md)  
   Overview of built-in tools and how to use them
