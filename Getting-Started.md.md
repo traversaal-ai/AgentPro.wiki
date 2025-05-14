@@ -29,11 +29,6 @@ pip install -r requirements.txt
 
 Make sure you set required API Key too if model or tool required. For example for your `OPENAI_API_KEY` is set using one of the following methods:
 
-### .env file
-```env
-OPENAI_API_KEY=your_openai_api_key
-```
-
 ### Directly in python script
 ```python
 import os
