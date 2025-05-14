@@ -34,25 +34,30 @@ This example demonstrates how to:
 
 ## ✅ Before You Run
 
-Make sure your `OPENAI_API_KEY` is set either in your `.env` file:
+Make sure your `OPENAI_API_KEY` is set using one of the following methods:
 
-### Method 1:
+### .env file
 ```env
 OPENAI_API_KEY=your_openai_api_key
 ```
 
-### Method 2:
-For Linux/macOS:
+### Directly in python script
+```python
+import os
+os.environ["OPENAI_API_KEY"] = "your_openai_api_key"
+```
+
+### For Linux/macOS:
 ```bash
 export OPENAI_API_KEY=your_openai_api_key
 ```
 
-### Method 3:
-For Windows (Command Prompt):
+### For Windows:
+For Command Prompt
 ```bash
 set OPENAI_API_KEY=your_openai_api_key
 ```
-For Windows (PowerShell):
+For PowerShell
 ```bash
 $env:OPENAI_API_KEY="your_openai_api_key"
 ```
