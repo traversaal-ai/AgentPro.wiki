@@ -24,7 +24,7 @@ It supports:
 - [Tools](./Tools.md)  
   Overview of built-in tools and how to use them
 
-- [Create Custom Tools](./Create-Custom-Tools.md)  
+- [Custom Tools](./Create-Custom-Tools.md)  
   Guide to building and registering your own tools
 
 - [Agents](./Agents.md)   
