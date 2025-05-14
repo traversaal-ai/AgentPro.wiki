@@ -40,3 +40,4 @@ response = myagent.run(query)
 
 print(response.final_answer)
 ```
+You can also use this [Custom Tool](https://github.com/traversaal-ai/AgentPro/blob/main/cookbook/custool_tool.ipynb) jupyter notebook to run AgentPro quickly in Colab.
