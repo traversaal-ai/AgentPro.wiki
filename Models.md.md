@@ -1,8 +1,3 @@
-# Model Clients
-
-AgentPro supports multiple language model backends through a unified client interface. This module allows seamless interaction with OpenAI and other providers via LiteLLM.
-
-
 ## Supported Providers
 
 - **OpenAI** — via the official `openai` Python SDK  
