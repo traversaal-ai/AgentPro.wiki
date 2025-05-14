@@ -94,3 +94,15 @@ tool = UserInputTool()
 result = tool.run("Please provide more details about your project goals.")
 print("Agent received:", result)
 ```
+
+## YFinanceTool
+
+This tool fetches stock and company information from **Yahoo Finance** using the `yfinance` library. It supports basic or extended detail levels, including recent stock history.
+
+```python
+from agentpro.tools import YFinanceTool
+
+tool = YFinanceTool()
+result = tool.run({"ticker": "AAPL", "detail_level": "extended"})
+print(result)
+```
