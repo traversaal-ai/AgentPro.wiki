@@ -10,7 +10,7 @@ pip install git+https://github.com/traversaal-ai/AgentPro.git -q
 ```
 
 ## For Fixed version
-To ensure your environment uses a fixed version of this package.
+To ensure your environment uses a fixed version of this package, either install with commit number or use developer mode method.
 ```bash
 pip install git+https://github.com/traversaal-ai/AgentPro.git@<commit> -q
 ```
