@@ -2,7 +2,6 @@
 
 AgentPro supports a modular tool system that allows agents to perform real-world tasks such as searching the internet, generating slides, analyzing data, and more.
 
----
 
 ## What is a Tool?
 
@@ -15,7 +14,6 @@ Each tool includes:
 - An **action_type** (used internally in action plans)
 - An **input_format** (to define what input the tool expects)
 
----
 
 ## QuickInternetTool
 
