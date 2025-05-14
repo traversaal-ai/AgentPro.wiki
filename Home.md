@@ -9,7 +9,6 @@ It supports:
 - 🔗 Compatibility with both OpenAI and open-source LLMs
 - 📦 Clean and extensible architecture suitable for both research and production
 
----
 
 ## 📘 Documentation Index
 
@@ -28,10 +27,6 @@ It supports:
 - [Create Custom Tools](./Create-Custom-Tools.md)  
   Guide to building and registering your own tools
 
-- [Hackathon](./Hackathon.md)  
-  Details about the Traversaal x Optimized AI Hackathon 2025
-
----
 
 ## 💡 Use Cases
 
@@ -42,7 +37,6 @@ AgentPro is ideal for building:
 - Data analysis agents
 - Custom vertical agents for enterprise automation
 
----
 
 ## 🔗 Repository
 
