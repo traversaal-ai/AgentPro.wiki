@@ -9,6 +9,8 @@ The `create_model` uses OpenAI’s SDK to make chat completions with GPT models 
 import os
 from agentpro import create_model
 
+os.environ["OPENAI_API_KEY"] = "<openai_api_key>"
+
 # Create a model with OpenAI
 model = create_model(
     provider="openai",
