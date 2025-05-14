@@ -20,12 +20,14 @@ This tool allows the agent to search the web using [DuckDuckGo](https://duckduck
 ```python
 from agentpro.tools import QuickInternetTool
 
-quick_tool = QuickInternetTool()
+quick_internet_tool = QuickInternetTool()
 
-print(quick_tool.get_tool_description())  # Optional
+# Optional: View metadata
+print(quick_internet_tool.get_tool_description())
 
-# Perform search
-output = quick_tool.run("Height of Eiffel Tower")
+# Optional: Test it
+output = quick_internet_tool.run("Height of Eiffel Tower")
+print(output)
 ```
 
 ## CalculateTool
@@ -35,11 +37,14 @@ This tool allows the agent to perform basic arithmetic calculations using Python
 ```python
 from agentpro.tools import CalculateTool
 
-calc = CalculateTool()
-print(calc.get_tool_description())  # Optional
+calculator_tool = CalculateTool()
 
-# Run a sample calculation
-print(calc.run("2 + 3 * (5 - 1)"))  # Should return "14"
+# Optional: View metadata
+print(calculator_tool.get_tool_description())
+
+# Optional: Test it
+result = calculator_tool.run("2 + 3 * (5 - 1)")
+print(result)  # Output: "14"
 ```
 
 ## AresInternetTool
@@ -48,14 +53,16 @@ This tool uses the [Ares API by Traversaal](https://api.traversaal.ai/) to fetch
 
 ```python
 from agentpro.tools import AresInternetTool
+import os
 
-tool = AresInternetTool()
-result = tool.run("Best restaurants in San Francisco")
-print(result)
-```
-Make sure, you set your `Ares API` key via .env file:
-```
-Ares API=Ares API
+# Set your API key
+os.environ["ARES_API_KEY"] = "your_ares_api_key"
+
+ares_tool = AresInternetTool()
+
+# Optional: Test it
+output = ares_tool.run("Latest trends in AI safety")
+print(output)
 ```
 
 
@@ -66,22 +73,35 @@ This tool generates a simple PowerPoint presentation (`.pptx`) from structured i
 ```python
 from agentpro.tools import SlideGenerationTool
 
-tool = SlideGenerationTool()
+slide_generation_tool = SlideGenerationTool()
+
+# Optional: View metadata
+print(slide_generation_tool.get_tool_description())
+
+# Optional: Test it
 input_data = {
     "title": "AI for Everyone",
     "filename": "ai_presentation",
     "slides": [
         {
             "title": "What is AI?",
-            "points": ["AI stands for Artificial Intelligence", "Mimics human cognitive functions"]
+            "points": [
+                "AI stands for Artificial Intelligence",
+                "Mimics human cognitive functions"
+            ]
         },
         {
             "title": "Applications",
-            "points": ["Healthcare", "Finance", "Education"]
+            "points": [
+                "Healthcare",
+                "Finance",
+                "Education"
+            ]
         }
     ]
 }
-result = tool.run(input_data)
+
+result = slide_generation_tool.run(input_data)
 print(result)
 ```
 
@@ -92,9 +112,11 @@ This tool allows the agent to **pause and ask the user for more information** be
 ```python
 from agentpro.tools import UserInputTool
 
-tool = UserInputTool()
-result = tool.run("Please provide more details about your project goals.")
-print("Agent received:", result)
+user_input_tool = UserInputTool()
+
+# Optional: Test it
+response = user_input_tool.run("Please describe your project goals:")
+print("User responded with:", response)
 ```
 
 ## YFinanceTool
@@ -104,9 +126,11 @@ This tool fetches stock and company information from **Yahoo Finance** using the
 ```python
 from agentpro.tools import YFinanceTool
 
-tool = YFinanceTool()
-result = tool.run({"ticker": "AAPL", "detail_level": "extended"})
-print(result)
+finance_tool = YFinanceTool()
+
+# Optional: Test it
+output = finance_tool.run({"ticker": "AAPL", "detail_level": "extended"})
+print(output)
 ```
 
 ## TraversaalProRAGTool
@@ -115,8 +139,14 @@ This tool connects to the **Traversaal Pro RAG API** to perform intelligent docu
 
 ```python
 from agentpro.tools import TraversaalProRAGTool
+import os
 
-tool = TraversaalProRAGTool()
-response = tool.run("chemical safety protocol")
-print(response)
+# Set your API key
+os.environ["TRAVERSAAL_PRO_API_KEY"] = "your_traversaal_api_key"
+
+traversaal_rag_tool = TraversaalProRAGTool()
+
+# Optional: Test it
+output = traversaal_rag_tool.run("What is the chemical safety protocol?")
+print(output)
 ```
