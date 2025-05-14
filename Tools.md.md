@@ -53,3 +53,30 @@ print(result)
 ```
 ### API Key Required
 You must set your Ares API key via .env file:
+
+
+## SlideGenerationTool
+
+This tool generates a simple PowerPoint presentation (`.pptx`) from structured input including a title and slide content. It uses the `python-pptx` library under the hood.
+
+```python
+from agentpro.tools import SlideGenerationTool
+
+tool = SlideGenerationTool()
+input_data = {
+    "title": "AI for Everyone",
+    "filename": "ai_presentation",
+    "slides": [
+        {
+            "title": "What is AI?",
+            "points": ["AI stands for Artificial Intelligence", "Mimics human cognitive functions"]
+        },
+        {
+            "title": "Applications",
+            "points": ["Healthcare", "Finance", "Education"]
+        }
+    ]
+}
+result = tool.run(input_data)
+print(result)
+```
