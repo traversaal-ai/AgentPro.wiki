@@ -165,7 +165,7 @@ print(output)
 
 ## TraversaalProRAGTool
 
-This tool connects to the **Traversaal Pro RAG API** to perform intelligent document retrieval. It returns context-aware answers and relevant excerpts from internal or uploaded documents.
+This tool connects to the **Traversaal Pro RAG API** to perform intelligent document retrieval. It returns context-aware answers and relevant excerpts from internal or uploaded documents. You can setup RAG for this tool at [Traversaal Pro RAG](https://pro.traversaal.ai/).
 
 ```python
 from agentpro.tools import TraversaalProRAGTool
