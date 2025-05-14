@@ -90,6 +90,9 @@ os.environ["ARES_API_KEY"] = "your_ares_api_key"
 
 ares_tool = AresInternetTool(os.getenv("ARES_API_KEY", None))
 
+# Optional: View metadata
+print(ares_tool.get_tool_description())
+
 # Optional: Test it
 output = ares_tool.run("Latest trends in AI safety")
 print(output)
@@ -144,6 +147,9 @@ from agentpro.tools import UserInputTool
 
 user_input_tool = UserInputTool()
 
+# Optional: View metadata
+print(user_input_tool.get_tool_description())
+
 # Optional: Test it
 response = user_input_tool.run("Please describe your project goals:")
 print("User responded with:", response)
@@ -157,6 +163,9 @@ This tool fetches stock and company information from **Yahoo Finance** using the
 from agentpro.tools import YFinanceTool
 
 finance_tool = YFinanceTool()
+
+# Optional: View metadata
+print(finance_tool.get_tool_description())
 
 # Optional: Test it
 output = finance_tool.run({"ticker": "AAPL", "detail_level": "extended"})
@@ -174,7 +183,10 @@ import os
 # Set your API key
 os.environ["TRAVERSAAL_PRO_API_KEY"] = "your_traversaal_api_key"
 
-traversaal_rag_tool = TraversaalProRAGTool(api_key=os.getenv("TRAVERSAAL_PRO_API_KEY", None), document_names="<document name 1, document name 2>")
+traversaal_rag_tool = TraversaalProRAGTool(api_key=os.getenv("TRAVERSAAL_PRO_API_KEY", None), document_names="<document_name_1, document_name_2>")
+
+# Optional: View metadata
+print(traversaal_rag_tool.get_tool_description())
 
 # Optional: Test it
 output = traversaal_rag_tool.run("What is the policy for remote work in <document name>")
