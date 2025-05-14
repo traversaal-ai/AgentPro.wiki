@@ -1,3 +1,10 @@
+Before you start, set your `OPENAI_API_KEY`:
+
+For Linux/macOS Terminal:
+```bash
+export OPENAI_API_KEY=your_openai_api_key
+```
+
 ```python
 import os
 from agentpro import ReactAgent
@@ -30,22 +37,10 @@ This example demonstrates how to:
 - Register a tool (`QuickInternetTool`) for internet-based queries
 - Use `ReactAgent` to process the query using a structured reasoning loop
 
----
 
 ## Before You Run
 
-Make sure your `OPENAI_API_KEY` is set using one of the following methods:
-
-### .env file
-```env
-OPENAI_API_KEY=your_openai_api_key
-```
-
-### Directly in python script
-```python
-import os
-os.environ["OPENAI_API_KEY"] = "your_openai_api_key"
-```
+Set your `OPENAI_API_KEY` is set using one of the following methods:
 
 ### For Linux/macOS:
 ```bash
@@ -60,4 +55,10 @@ set OPENAI_API_KEY=your_openai_api_key
 For PowerShell
 ```bash
 $env:OPENAI_API_KEY="your_openai_api_key"
+```
+
+### directly in python script
+```python
+import os
+os.environ["OPENAI_API_KEY"] = "your_openai_api_key"
 ```
