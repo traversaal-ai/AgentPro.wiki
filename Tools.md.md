@@ -88,7 +88,7 @@ import os
 # Set your API key
 os.environ["ARES_API_KEY"] = "your_ares_api_key"
 
-ares_tool = AresInternetTool()
+ares_tool = AresInternetTool(os.getenv("ARES_API_KEY", None))
 
 # Optional: Test it
 output = ares_tool.run("Latest trends in AI safety")
@@ -174,7 +174,7 @@ import os
 # Set your API key
 os.environ["TRAVERSAAL_PRO_API_KEY"] = "your_traversaal_api_key"
 
-traversaal_rag_tool = TraversaalProRAGTool(api_key=userdata.get("TRAVERSAAL_PRO_API_KEY"), document_names="<document name 1, document name 2>")
+traversaal_rag_tool = TraversaalProRAGTool(api_key=os.getenv("TRAVERSAAL_PRO_API_KEY", None), document_names="<document name 1, document name 2>")
 
 # Optional: Test it
 output = traversaal_rag_tool.run("What is the policy for remote work in <document name>")
