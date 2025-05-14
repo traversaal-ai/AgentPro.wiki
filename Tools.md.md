@@ -19,12 +19,23 @@ Each tool includes:
 
 This tool allows the agent to search the web using [DuckDuckGo](https://duckduckgo.com) and return top results.
 
-### Example Usage
-
 ```python
 from agentpro.tools import QuickInternetTool
 
 tool = QuickInternetTool()
 result = tool.run("Latest advancements in AI")
+print(result)
+```
+
+
+## CalculateTool
+
+This tool allows the agent to perform basic arithmetic calculations using Python’s `eval` (safely filtered).
+
+```python
+from agentpro.tools import CalculateTool
+
+tool = CalculateTool()
+result = tool.run("2 + 3 * (5 - 1)")
 print(result)
 ```
