@@ -36,16 +36,18 @@ This example demonstrates how to:
 
 Make sure your `OPENAI_API_KEY` is set either in your `.env` file:
 
+### Method 1:
 ```env
 OPENAI_API_KEY=your_openai_api_key
 ```
 
-Or set it manually in your terminal environment:
-
+### Method 2:
 For Linux/macOS:
 ```bash
 export OPENAI_API_KEY=your_openai_api_key
 ```
+
+### Method 3:
 For Windows (Command Prompt):
 ```bash
 set OPENAI_API_KEY=your_openai_api_key
