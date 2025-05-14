@@ -19,17 +19,14 @@ It supports:
 - [Quick Start](./Quick-Start.md)  
   End-to-end code example to get your first agent running
 
-- [Tools API](./Tools-API.md)  
+- [Models](./Models.md)  
+  End-to-end code example to get your first agent running
+
+- [Tools](./Tools-API.md)  
   Overview of built-in tools and how to use them
 
 - [Create Custom Tools](./Create-Custom-Tools.md)  
   Guide to building and registering your own tools
-
-- [Architecture](./Architecture.md)  
-  Breakdown of the core components and agent workflow
-
-- [Core Classes](./Core-Classes.md)  
-  Definitions and functionality of ReactAgent, Tool, ThoughtStep, etc.
 
 - [Hackathon](./Hackathon.md)  
   Details about the Traversaal x Optimized AI Hackathon 2025
