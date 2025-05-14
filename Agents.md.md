@@ -1,5 +1,3 @@
-# Agents
-
 AgentPro includes support for building modular, reasoning-based AI agents using a structured ReAct loop. Each agent follows a step-by-step process that includes:
 
 - **Thought** — the model reasons about the next step
@@ -7,9 +5,7 @@ AgentPro includes support for building modular, reasoning-based AI agents using 
 - **Observation** — the tool returns results to inform next reasoning
 - **Final Answer** — the complete response to the original user query
 
----
-
-## 🧠 ReactAgent
+## ReactAgent
 
 The `ReactAgent` class implements a lightweight **ReAct-style agent** that interacts with tools, tracks reasoning steps, and uses an LLM backend to plan its next move.
 
