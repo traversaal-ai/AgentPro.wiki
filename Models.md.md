@@ -28,15 +28,28 @@ print(response)
 ```
 
 ## LiteLLM Integration
-The `LiteLLMClient` enables flexible routing across LLM providers using the [litellm](https://github.com/BerriAI/litellm) interface.
+The `litellm` enables flexible routing across LLM providers using the [litellm](https://github.com/BerriAI/litellm) interface.
 
 ```python
-from agentpro.model import LiteLLMClient
+import os
+from agentpro import create_model
 
-client = LiteLLMClient(
-    api_key="your-key",
-    model_name="claude-3-haiku",
+# Set your Anthropic API key (optional if already in environment)
+os.environ["ANTHROPIC_API_KEY"] = "your_anthropic_api_key"
+
+# Create a model client using LiteLLM for Claude 3.5 Sonnet
+model = create_model(
+    provider="litellm",
+    model_name="claude-3-5-sonnet-latest",
+    api_key=os.getenv("ANTHROPIC_API_KEY"),
     litellm_provider="anthropic"
 )
-response = client.chat_completion("You are helpful.", "Summarize this article.")
+
+# Use the model to generate a response
+response = model.chat_completion(
+    system_prompt="You are a helpful assistant.",
+    user_prompt="Explain the difference between supervised and unsupervised learning."
+)
+
+print(response)
 ```
