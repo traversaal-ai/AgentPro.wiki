@@ -1,5 +1,3 @@
-# Tools
-
 AgentPro supports a modular tool system that allows agents to perform real-world tasks such as searching the internet, generating slides, analyzing data, and more.
 
 
