@@ -15,7 +15,9 @@ os.environ["OPENAI_API_KEY"] = "<openai_api_key>"
 model = create_model(
     provider="openai",
     model_name="gpt-4o",
-    api_key=os.getenv("OPENAI_API_KEY", None)
+    api_key=os.getenv("OPENAI_API_KEY", None),
+    temperature=0.7,
+    max_tokens=2048
 )
 
 # Optional: Test it
@@ -42,7 +44,9 @@ model = create_model(
     provider="litellm",
     model_name="claude-3-5-sonnet-latest",
     api_key=os.getenv("ANTHROPIC_API_KEY"),
-    litellm_provider="anthropic"
+    litellm_provider="anthropic",
+    temperature=0.7,
+    max_tokens=2048
 )
 
 # Use the model to generate a response
