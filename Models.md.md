@@ -57,23 +57,3 @@ response = model.chat_completion(
 
 print(response)
 ```
-
-## Temperature and Max Token
-There are various ways to define temperature and max tokens
-```python
-# Using defaults (temperature=0.7, max_tokens=2048)
-model = create_model(provider="openai")
-
-# Custom temperature and max_tokens at creation
-model = create_model(
-    provider="openai", 
-    temperature=0.3, 
-    max_tokens=1000
-)
-
-# Use instance defaults
-response = model.chat_completion(
-    system_prompt="You are a helpful assistant",
-    user_prompt="Hello"
-)
-```
